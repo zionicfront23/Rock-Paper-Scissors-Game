@@ -84,7 +84,7 @@
             this.label1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Brown;
-            this.label1.Location = new System.Drawing.Point(824, 42);
+            this.label1.Location = new System.Drawing.Point(670, 21);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(693, 97);
             this.label1.TabIndex = 1;
@@ -99,7 +99,7 @@
             this.button1.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.LawnGreen;
-            this.button1.Location = new System.Drawing.Point(750, 804);
+            this.button1.Location = new System.Drawing.Point(571, 864);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(914, 105);
             this.button1.TabIndex = 2;

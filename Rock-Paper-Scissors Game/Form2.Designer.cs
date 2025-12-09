@@ -65,10 +65,10 @@
             this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.label1.BackColor = System.Drawing.Color.Chartreuse;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(727, 111);
+            this.label1.Location = new System.Drawing.Point(612, 50);
             this.label1.Margin = new System.Windows.Forms.Padding(3);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(816, 134);
+            this.label1.Size = new System.Drawing.Size(981, 227);
             this.label1.TabIndex = 2;
             this.label1.Text = "Choose Gamemode!";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
