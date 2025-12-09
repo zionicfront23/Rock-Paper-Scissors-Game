@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rock-Paper-Scissors Game", "Rock-Paper-Scissors Game\Rock-Paper-Scissors Game.csproj", "{692C652C-5D71-4AD9-9053-E074AEDB00D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{692C652C-5D71-4AD9-9053-E074AEDB00D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{692C652C-5D71-4AD9-9053-E074AEDB00D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{692C652C-5D71-4AD9-9053-E074AEDB00D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{692C652C-5D71-4AD9-9053-E074AEDB00D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9536B39C-606F-4D09-B0E7-8E24F6465168}
+	EndGlobalSection
+EndGlobal
